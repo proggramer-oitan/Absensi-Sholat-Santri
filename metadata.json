@@ -1,0 +1,7 @@
+{
+  "name": "Hidayatullah Kudus Prayer Tracker",
+  "description": "A comprehensive daily prayer attendance application for santri at Hidayatullah Islamic Boarding School, Kudus, featuring QR attendance, analytics, and spiritual motivation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
